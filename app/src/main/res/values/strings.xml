@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AirPlay Mirror TV</string>
+    <string name="app_subtitle">AirPlay Screen Mirroring Receiver for Smart TV</string>
+
+    <string name="notification_channel_name">AirPlay Receiver</string>
+    <string name="notification_channel_desc">Keeps the TV discoverable for Apple AirPlay mirroring</string>
+    <string name="notification_ready">Ready for AirPlay as %1$s</string>
+    <string name="notification_mirroring">Mirroring from %1$s</string>
+
+    <string name="label_receiver_name">TV Receiver Name</string>
+    <string name="status_ready_ip">Ready · %1$s:%2$d</string>
+    <string name="status_discovery_paused">Discovery paused</string>
+    <string name="status_no_network">Waiting for Wi-Fi or Ethernet…</string>
+    <string name="badge_passcode_enabled">Passcode: %1$s</string>
+
+    <string name="guide_title">How to Mirror</string>
+    <string name="guide_step_1">1. Connect your iPhone, iPad, or Mac to the same Wi-Fi network as this TV.</string>
+    <string name="guide_step_2">2. Open Control Center and tap Screen Mirroring (or AirPlay on Mac).</string>
+    <string name="guide_step_3">3. Select \"%1$s\" from the device list.</string>
+    <string name="guide_remote_tip">Tip: Press OK or Left on your TV remote while mirroring to open controls.</string>
+
+    <string name="action_settings">Settings</string>
+    <string name="action_pause_discovery">Pause Discovery</string>
+    <string name="action_resume_discovery">Resume Discovery</string>
+    <string name="action_refresh_network">Refresh Network</string>
+
+    <string name="unknown_apple_device">Apple Device</string>
+    <string name="overlay_title">AirPlay Controls</string>
+    <string name="overlay_resolution_fmt">Video: %1$d × %2$d</string>
+    <string name="action_mute">Mute Audio</string>
+    <string name="action_unmute">Unmute Audio</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_hide_controls">Hide Controls</string>
+
+    <string name="settings_title">AirPlay Receiver Settings</string>
+    <string name="setting_receiver_name">Receiver Name</string>
+    <string name="setting_receiver_name_desc">Name shown in Apple Screen Mirroring list</string>
+    <string name="setting_discovery">AirPlay Discovery</string>
+    <string name="setting_discovery_desc">Advertise this TV over local network (mDNS)</string>
+    <string name="setting_passcode_enabled">Passcode Protection</string>
+    <string name="setting_passcode_enabled_desc">Require a passcode before Apple devices can mirror</string>
+    <string name="setting_passcode_value">Passcode</string>
+    <string name="setting_passcode_value_desc">4+ digit code entered on your Apple device</string>
+    <string name="setting_passcode_hint">Enter at least 4 digits</string>
+    <string name="setting_quality">Mirroring Quality</string>
+    <string name="setting_quality_desc">Preferred resolution and frame rate advertised to sender</string>
+    <string name="setting_reset">Reset to Defaults</string>
+    <string name="setting_reset_desc">Restore default receiver name, quality, and security settings</string>
+    <string name="setting_reset_confirm">Reset receiver name, passcode, discovery, and quality back to defaults?</string>
+
+    <string name="state_on">On</string>
+    <string name="state_off">Off</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_back">Back</string>
+</resources>
